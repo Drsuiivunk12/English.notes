@@ -6,22 +6,30 @@
 <title>英語の手帳</title>
 <meta name="claude:search" content="日本語で学ぶ英語学習帳。単語の発音記号と音声、中級以上の文法、よく使う言い回しとことわざを見て、四択や入力の問題で復習できます。">
 <style>
-:root{color-scheme:light;--bg:#eef3f8;--card:#fff;--ink:#14233b;--sub:#53657d;--line:#cbd8e6;--mark:#ffe36e;--blue:#1f56c4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#101a2b;--card:#18253a;--ink:#e8eef7;--sub:#a5b4c9;--line:#30425f;--mark:#6b5a10;--blue:#8db2ff}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#101a2b;--card:#18253a;--ink:#e8eef7;--sub:#a5b4c9;--line:#30425f;--mark:#6b5a10;--blue:#8db2ff}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,sans-serif}
-main{max-width:44rem;margin:auto;padding:1rem}
-h1{font-size:1.6rem;margin:.5rem 0}
-nav{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1rem}
-button,input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.45rem .8rem}
+:root{color-scheme:light;--bg:#f6f7f9;--card:#fff;--ink:#141d45;--sub:#687089;--line:#e3e5ec;--main:#141d45;--on:#fff;--blue:#426be0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1220;--card:#191d30;--ink:#eef0fa;--sub:#a3a9c2;--line:#31364f;--main:#8fa8ff;--on:#10142a;--blue:#8fa8ff}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1220;--card:#191d30;--ink:#eef0fa;--sub:#a3a9c2;--line:#31364f;--main:#8fa8ff;--on:#10142a;--blue:#8fa8ff}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+main{max-width:40rem;margin:auto;padding:1rem}
+h1,h2{font-family:Georgia,serif;margin:.4rem 0}
+h2{font-size:2.4rem;line-height:1.25;overflow-wrap:anywhere}
+nav,.seg{display:flex;gap:.2rem;flex-wrap:wrap;margin:.6rem 0}
+button,input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .9rem}
 button{cursor:pointer}
-nav button[aria-pressed=true]{background:var(--mark);font-weight:700}
-input{width:100%;box-sizing:border-box}
-article{background:var(--card);border-bottom:2px solid var(--line);padding:.7rem .9rem}
-article b{font-size:1.15rem}
+[aria-pressed=true],.primary{background:var(--main);color:var(--on);border-color:var(--main)}
+input{width:100%;box-sizing:border-box;text-align:center;border-radius:16px;padding:1rem}
+.wide{display:block;width:100%;margin:.5rem 0;border-radius:14px;padding:.9rem}
+article,.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:1.2rem;margin:.7rem 0;box-shadow:0 8px 24px #141d450d}
+.card{text-align:center}
+article b{font-size:1.25rem}
 small{color:var(--sub);display:block}
-.ipa{color:var(--blue);margin:0 .5rem}
-.choice{display:block;width:100%;text-align:left;margin:.4rem 0}
+.bar{display:flex;gap:4px}.bar i{flex:1;height:8px;border-radius:4px;background:var(--line)}
+.donut{width:11rem;height:11rem;border-radius:50%;margin:1rem auto;display:grid;place-items:center}
+.donut span{width:8rem;height:8rem;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:2rem}
+.dot{display:inline-block;width:.8rem;height:.8rem;border-radius:50%;margin-right:.5rem}
+.ja{font-size:1.9rem;font-weight:800;line-height:1.4;margin:.6rem 0;color:var(--blue)}
+.sub{color:var(--sub)}
+.spk{display:inline-flex;align-items:center;gap:.3rem;margin:.3rem}
 </style>
 </head>
 <body>
@@ -75,7 +83,64 @@ thorough|ˈθɜːroʊ|徹底的な|Do a thorough check.
 ubiquitous|juːˈbɪkwətəs|至る所にある|Phones are ubiquitous.
 undermine|ˌʌndərˈmaɪn|損なう|Lies undermine trust.
 versatile|ˈvɜːrsətəl|多才な|She is a versatile actor.
-vulnerable|ˈvʌlnərəbəl|傷つきやすい|Babies are vulnerable.`;
+vulnerable|ˈvʌlnərəbəl|傷つきやすい|Babies are vulnerable.
+abundant|əˈbʌndənt|豊富な|Water is abundant here.
+advocate|ˈædvəkeɪt|提唱する|They advocate reform.
+allocate|ˈæləkeɪt|割り当てる|Allocate more time to reading.
+alleviate|əˈliːvieɪt|和らげる|This will alleviate the pain.
+analyze|ˈænəlaɪz|分析する|Let's analyze the data.
+appreciate|əˈpriːʃieɪt|感謝する|I appreciate your help.
+assess|əˈses|評価する|We must assess the risk.
+authentic|ɔːˈθentɪk|本場の|This is authentic cooking.
+bewilder|bɪˈwɪldər|当惑させる|The rules bewilder me.
+bias|ˈbaɪəs|偏り|Everyone has some bias.
+boost|buːst|高める|Praise can boost confidence.
+brisk|brɪsk|きびきびした|We took a brisk walk.
+cautious|ˈkɔːʃəs|用心深い|Be cautious on ice.
+cherish|ˈtʃerɪʃ|大切にする|I cherish those memories.
+coincide|ˌkoʊɪnˈsaɪd|同時に起こる|Our holidays coincide.
+compromise|ˈkɑːmprəmaɪz|妥協|We reached a compromise.
+conceal|kənˈsiːl|隠す|He tried to conceal his anger.
+concise|kənˈsaɪs|簡潔な|Keep your email concise.
+contradict|ˌkɑːntrəˈdɪkt|矛盾する|The facts contradict his claim.
+convey|kənˈveɪ|伝える|Words cannot convey my joy.
+curb|kɜːrb|抑える|We need to curb spending.
+curious|ˈkjʊriəs|好奇心の強い|Cats are curious.
+dedicate|ˈdedɪkeɪt|捧げる|She will dedicate her life to art.
+dismiss|dɪsˈmɪs|退ける|Don't dismiss the idea.
+dwell|dwel|くよくよ考える|Don't dwell on the past.
+elaborate|ɪˈlæbərət|入念な|They made elaborate plans.
+emerge|ɪˈmɜːrdʒ|現れる|New problems emerge daily.
+enhance|ɪnˈhæns|向上させる|Salt can enhance flavor.
+evaluate|ɪˈvæljueɪt|査定する|We evaluate each case.
+exaggerate|ɪɡˈzædʒəreɪt|大げさに言う|Don't exaggerate.
+explicit|ɪkˈsplɪsɪt|明白な|Give explicit instructions.
+fluctuate|ˈflʌktʃueɪt|変動する|Prices fluctuate.
+fragile|ˈfrædʒəl|壊れやすい|The glass is fragile.
+frugal|ˈfruːɡəl|倹約な|He lives a frugal life.
+gratitude|ˈɡrætɪtuːd|感謝の気持ち|I want to show my gratitude.
+hinder|ˈhɪndər|妨げる|Snow may hinder travel.
+humble|ˈhʌmbəl|謙虚な|Stay humble.
+implement|ˈɪmplɪment|実施する|We will implement the policy.
+imply|ɪmˈplaɪ|ほのめかす|What do you imply?
+incentive|ɪnˈsentɪv|動機づけ|Money is a strong incentive.
+integrity|ɪnˈteɡrəti|誠実さ|She has great integrity.
+linger|ˈlɪŋɡər|長引く|The smell may linger.
+mitigate|ˈmɪtɪɡeɪt|軽減する|Trees mitigate the heat.
+modest|ˈmɑːdɪst|控えめな|He is modest about success.
+negligible|ˈneɡlɪdʒəbəl|ごくわずかな|The cost is negligible.
+nurture|ˈnɜːrtʃər|育む|Parents nurture talent.
+obsolete|ˌɑːbsəˈliːt|時代遅れの|This method is obsolete.
+pragmatic|præɡˈmætɪk|現実的な|Take a pragmatic approach.
+profound|prəˈfaʊnd|深い|It had a profound effect.
+prominent|ˈprɑːmɪnənt|著名な|He is a prominent writer.
+redundant|rɪˈdʌndənt|余分な|This word is redundant.
+retain|rɪˈteɪn|保つ|Soil can retain water.
+scarce|skers|乏しい|Food was scarce.
+sincere|sɪnˈsɪr|心からの|Please accept my sincere thanks.
+sustain|səˈsteɪn|維持する|We cannot sustain this pace.
+tentative|ˈtentətɪv|仮の|We set a tentative date.
+vivid|ˈvɪvɪd|鮮明な|I have vivid memories.`;
 const G=`had + 過去分詞, would have|過去の事実に反する仮定|If I had known, I would have come.
 If ... had, ... would (now)|過去の仮定と現在の結果|If I had slept, I would be fine now.
 Had + 主語 + 過去分詞|if の省略と倒置|Had I seen it, I would have told you.
@@ -110,7 +175,81 @@ What ... is|強調したい点を示す|What I need is sleep.
 whatever / however|たとえ〜でも|However hard it is, try.
 lest + 主語 + 原形|〜しないように|Speak softly lest he wake.
 demand that + 原形|要求の仮定法|I demand that he apologize.
-as if + 仮定法|まるで〜のように|He talks as if he knew everything.`;
+as if + 仮定法|まるで〜のように|He talks as if he knew everything.
+現在完了進行形|ずっと〜している|I have been waiting for an hour.
+過去完了|その時までに〜していた|The train had left when I arrived.
+過去完了進行形|それまでずっと〜していた|She had been crying before I came.
+未来完了|〜までに終えているだろう|I will have finished by noon.
+未来進行形|〜しているだろう|I will be working at nine.
+be about to|まさに〜するところ|I was about to call you.
+be on the verge of|〜する寸前|He is on the verge of tears.
+be bound to|きっと〜する|You are bound to succeed.
+be likely to|〜しそうだ|It is likely to snow.
+be meant to|〜するはずのもの|This was meant to be a secret.
+be to + 原形|〜する予定だ|The meeting is to start soon.
+was going to|〜するつもりだった|I was going to tell you.
+might have + 過去分詞|〜したかもしれない|He might have missed the bus.
+could have + 過去分詞|〜できたのに|You could have won.
+would have been -ing|〜していただろう|I would have been sleeping.
+used to + 原形|以前は〜した|I used to live in Kyoto.
+would often|よく〜したものだ|We would often fish there.
+had better|〜しないとまずい|You had better hurry.
+ought to have|〜すべきだった|We ought to have left earlier.
+dare not|あえて〜しない|I dare not ask him.
+受け身の進行形|〜されているところ|The road is being repaired.
+受け身の完了形|〜されてしまった|The work has been done.
+It is said that|〜と言われている|It is said that he is rich.
+be said to have|〜だったと言われる|She is said to have been a singer.
+get + 過去分詞|〜される|He got fired last week.
+have + 人 + 原形|人に〜してもらう|I had him check my work.
+get + 人 + to|説得して〜させる|I got her to join us.
+make + 人 + 原形|無理に〜させる|They made me wait.
+let + 人 + 原形|〜させてあげる|Let me explain the problem.
+find + it + 形容詞 + to|〜するのは…だと分かる|I found it hard to sleep.
+too ... to|…すぎて〜できない|This tea is too hot to drink.
+enough to|〜できるほど…|She is old enough to vote.
+so ... that|とても…なので〜|It was so cold that I stayed in.
+such ... that|とても…な〜なので|It was such a good film that I cried.
+so as not to|〜しないように|I left early so as not to be late.
+in order for ... to|…が〜するために|I spoke slowly in order for him to follow.
+so that ... can|…が〜できるように|I study so that I can travel.
+in case|〜に備えて|Take a coat in case it gets cold.
+unless|〜でない限り|I will go unless it rains.
+provided that|〜という条件で|You may stay provided that you help.
+as long as|〜する限り|You can stay as long as you like.
+as far as|〜の範囲では|As far as I know, he is away.
+even if|たとえ〜でも|I will go even if it rains.
+even though|〜ではあるが|He came even though he was ill.
+whereas|一方で|I like tea, whereas she likes coffee.
+despite|〜にもかかわらず|We went out despite the rain.
+due to|〜が原因で|The game was canceled due to snow.
+given that|〜を考えると|Given that he is new, he did well.
+now that|今や〜なので|Now that you are here, let's begin.
+by the time|〜する頃には|By the time I woke, she had gone.
+not until|〜して初めて|Not until then did I understand.
+the moment|〜した瞬間に|Call me the moment you arrive.
+関係代名詞 what|〜すること|What he said surprised me.
+非制限用法の which|そしてそれは|He passed, which pleased us.
+前置詞 + 関係代名詞|関係節の丁寧な形|This is the house in which I grew up.
+whose|その人の〜|I met a man whose son is a pilot.
+whoever|〜する人は誰でも|Whoever comes is welcome.
+No matter what|何が〜しようと|No matter what happens, stay calm.
+間接疑問文|文の中の疑問|Do you know where he lives?
+付加疑問文|〜ですよね|You are busy, aren't you?
+So do I.|私もです|She likes cats, and so do I.
+Neither do I.|私もしません|He doesn't smoke, and neither do I.
+場所を前に出す倒置|〜に…がある|On the hill stands a church.
+動名詞の意味上の主語|人が〜すること|Do you mind my sitting here?
+remember -ing|〜した記憶がある|I remember locking the door.
+remember to|忘れずに〜する|Remember to lock the door.
+stop -ing|〜するのをやめる|He stopped smoking.
+worth -ing|〜する価値がある|This book is worth reading.
+It is no use -ing|〜しても無駄|It is no use complaining.
+There is no -ing|〜することはできない|There is no knowing what will happen.
+look forward to -ing|〜を楽しみにする|I look forward to seeing you.
+比較級の強調|ずっと〜|This is far better than that.
+倍数 + as ... as|…の何倍〜|It is twice as big as mine.
+no more than|たった〜しか|He is no more than a child.`;
 const P=`It's up to you.|あなた次第|
 I'm on my way.|今向かっている|
 That makes sense.|なるほど|
@@ -145,48 +284,129 @@ Two heads are better than one.|三人寄れば文殊の知恵|ことわざ
 Fortune favors the bold.|運は勇者に味方する|ことわざ
 Easier said than done.|言うは易く行うは難し|ことわざ
 Look before you leap.|転ばぬ先の杖|ことわざ
-This too shall pass.|これもいつか過ぎ去る|ことわざ`;
+This too shall pass.|これもいつか過ぎ去る|ことわざ
+How's it going?|調子はどう|
+Long time no see.|久しぶり|
+What's the catch?|何か裏があるの|
+I'll pass.|遠慮しておく|
+Sounds good.|いいね|
+I'm good, thanks.|大丈夫です|
+Go for it.|やってみなよ|
+It depends.|場合による|
+Never mind.|気にしないで|
+You name it.|何でもある|
+I'm all ears.|しっかり聞くよ|
+Keep me posted.|随時知らせて|
+Let's catch up.|近況を話そう|
+I'm swamped.|手いっぱいだ|
+That's a relief.|ほっとした|
+What a shame.|残念だね|
+Suit yourself.|好きにすれば|
+I owe you one.|恩に着る|
+Don't mention it.|どういたしまして|
+Make yourself at home.|くつろいでね|
+I'm on the fence.|迷っている|
+That rings a bell.|聞き覚えがある|
+It's a long story.|話せば長い|
+Cut to the chase.|本題に入って|
+I'm just looking.|見ているだけです|
+Can you fill me in?|詳しく教えて|
+Let's wrap it up.|そろそろ締めよう|
+I'm fed up.|もううんざり|
+It's not my cup of tea.|好みではない|
+Give me a hand.|手を貸して|
+Get over it.|もう忘れなよ|
+I'm under the weather.|体調が優れない|
+Speak of the devil.|噂をすれば影|ことわざ
+No pain, no gain.|苦労なくして得るものなし|ことわざ
+Time flies.|光陰矢のごとし|ことわざ
+Haste makes waste.|急いては事を仕損じる|ことわざ
+Out of sight, out of mind.|去る者は日々に疎し|ことわざ
+Like father, like son.|この親にしてこの子あり|ことわざ
+Birds of a feather flock together.|類は友を呼ぶ|ことわざ
+Kill two birds with one stone.|一石二鳥|ことわざ
+The grass is always greener on the other side.|隣の芝生は青い|ことわざ
+Curiosity killed the cat.|好奇心は身を滅ぼす|ことわざ
+Don't cry over spilt milk.|覆水盆に返らず|ことわざ
+Strike while the iron is hot.|鉄は熱いうちに打て|ことわざ
+All that glitters is not gold.|光るもの必ずしも金ならず|ことわざ
+A friend in need is a friend indeed.|まさかの時の友こそ真の友|ことわざ
+Beggars can't be choosers.|ぜいたくは言えない|ことわざ
+The pen is mightier than the sword.|文は武より強し|ことわざ
+No news is good news.|便りがないのは良い知らせ|ことわざ
+Too many cooks spoil the broth.|船頭多くして船山に上る|ことわざ
+Slow and steady wins the race.|急がば回れ|ことわざ
+Seeing is believing.|百聞は一見にしかず|ことわざ
+Knowledge is power.|知は力なり|ことわざ
+Honesty is the best policy.|正直は最善の策|ことわざ
+Laughter is the best medicine.|笑いは百薬の長|ことわざ
+Make hay while the sun shines.|好機を逃すな|ことわざ
+Once bitten, twice shy.|羹に懲りて膾を吹く|ことわざ
+Nothing ventured, nothing gained.|虎穴に入らずんば虎子を得ず|ことわざ
+Still waters run deep.|物静かな人ほど考えが深い|ことわざ
+Blood is thicker than water.|血は水よりも濃い|ことわざ
+You reap what you sow.|自業自得|ことわざ
+Let sleeping dogs lie.|触らぬ神に祟りなし|ことわざ
+Absence makes the heart grow fonder.|離れるほど思いは募る|ことわざ
+The squeaky wheel gets the grease.|声を上げる者が得をする|ことわざ
+Ignorance is bliss.|知らぬが仏|ことわざ
+History repeats itself.|歴史は繰り返す|ことわざ`;
 const rows=s=>s.split('\n').map(l=>l.split('|'));
 const D={単語:rows(W),文法:rows(G),言い回し:rows(P)};
-const pick=a=>a[Math.random()*a.length|0];
-const view=document.getElementById('view');
-const el=(t,text,cls)=>{const e=document.createElement(t);if(text)e.textContent=text;if(cls)e.className=cls;return e};
+const $=(t,text,cls)=>{const e=document.createElement(t);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
+const btn=(t,f,cls)=>{const b=$('button',t,cls);b.onclick=f;return b};
+const spk=(t,label='')=>{const b=btn(label,()=>say(t),'spk');b.insertAdjacentHTML('afterbegin','<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zM16 9a4 4 0 010 6M19 6a8 8 0 010 12"/></svg>');b.setAttribute('aria-label',(label||'音声')+'を再生');return b};
+const view=document.getElementById('view'),nav=document.getElementById('nav');
+let M={};try{M=JSON.parse(localStorage.getItem('mastery'))||{}}catch(e){}
 function say(t){if(!window.speechSynthesis)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}
-const sound=(label,t)=>{const b=el('button',label);b.onclick=()=>say(t);return b};
-function list(name){
- const q=el('input'),box=el('div');q.placeholder='検索';q.setAttribute('aria-label','検索');
- const draw=()=>{box.replaceChildren(...D[name].filter(r=>r.join(' ').toLowerCase().includes(q.value.toLowerCase())).map(r=>{
-  const a=el('article');a.append(el('b',r[0]));
-  if(name=='単語')a.append(el('span','/'+r[1]+'/','ipa'),sound('🔊 単語',r[0]),el('small',r[2]),el('div',r[3]),sound('🔊 例文',r[3]));
-  else if(name=='文法')a.append(el('small',r[1]),el('div',r[2]),sound('🔊 例文',r[2]));
-  else a.append(el('small',r[1]+(r[2]?'（'+r[2]+'）':'')),sound('🔊 聞く',r[0]));
-  return a}))};
- q.oninput=draw;draw();view.replaceChildren(el('p',D[name].length+'件'),q,box)}
-let ok=0,all=0;
-function quiz(typing){
- const name=pick(Object.keys(D)),r=pick(D[name]);
- const ja=x=>name=='単語'?x[2]:x[1], en=x=>name=='文法'?x[2]:x[0];
- const msg=el('p'),next=el('button','次の問題');next.hidden=true;next.onclick=()=>quiz(typing);
+const en=(n,r)=>n=='文法'?r[2]:r[0], ja=(n,r)=>n=='単語'?r[2]:r[1];
+const shuffle=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+const seg=(names,cur,f)=>{const d=$('div',null,'seg');names.forEach(n=>{const b=btn(n,()=>f(n));b.setAttribute('aria-pressed',n==cur);d.append(b)});return d};
+function home(){
+ const c=[0,0,0,0];Object.values(M).forEach(v=>c[v]++);
+ const col=['#d98f94','#f0d474','#93b0ea','#8ddf9d'],t=c.reduce((a,b)=>a+b,0);let at=0;
+ const stops=c.map((n,i)=>{const from=at;at+=t?n/t*100:0;return col[i]+' '+from+'% '+at+'%'}).join();
+ const card=$('div',null,'card'),d=$('div',null,'donut');d.style.background=t?'conic-gradient('+stops+')':'var(--line)';d.append($('span',t));
+ card.append($('b','学習の定着度'),d,...['要練習','上達中','得意','習得'].map((l,i)=>{const p=$('div',l+'　'+c[i]),o=$('span',null,'dot');o.style.background=col[i];p.prepend(o);return p}),btn('今すぐ練習する',()=>go('問題'),'wide primary'));
+ view.replaceChildren(card)}
+function list(name,mode='カード',i=0){
+ const a=D[name],top=seg(['カード','一覧'],mode,m=>list(name,m,i));
+ const info=r=>name=='単語'?['/'+r[1]+'/',r[2],r[3]]:name=='文法'?[r[1],r[2]]:[r[1]+(r[2]?'（'+r[2]+'）':'')];
+ if(mode=='一覧'){
+  const q=$('input'),box=$('div');q.placeholder='検索';
+  const draw=()=>box.replaceChildren(...a.filter(r=>r.join(' ').toLowerCase().includes(q.value.toLowerCase())).map(r=>{const c=$('article');c.append($('b',r[0]),...info(r).map(x=>$('div',x,x==ja(name,r)||x.startsWith(ja(name,r)+'（')?'ja':'sub')),spk(name=='文法'?r[2]:r[0]));if(name=='単語')c.append(spk(r[3],'例文'));return c}));
+  q.oninput=draw;draw();view.replaceChildren(top,q,box);return}
+ const r=a[i],card=$('div',null,'card'),back=$('div');back.hidden=true;back.append(...info(r).map(x=>$('p',x,x==ja(name,r)||x.startsWith(ja(name,r)+'（')?'ja':'sub')));
+ if(name=='単語')back.append(spk(r[3],'例文'));
+ card.append($('h2',r[0]),spk(name=='文法'?r[2]:r[0]),back,btn('意味を見る',e=>{back.hidden=false;e.target.hidden=true},'wide primary'));
+ view.replaceChildren(top,$('small',(i+1)+' / '+a.length),card,btn('前へ',()=>list(name,mode,(i+a.length-1)%a.length)),btn('次へ',()=>list(name,mode,(i+1)%a.length)))}
+let kind='混合',S;
+function start(){S={n:0,res:[]};ask()}
+function ask(){
+ const top=seg(['混合','四択','入力'],kind,k=>{kind=k;start()}),bar=$('div',null,'bar');
+ for(let i=0;i<20;i++){const x=$('i');if(i<S.res.length)x.style.background=S.res[i]?'#6cc783':'#d9767d';bar.append(x)}
+ if(S.n==20){view.replaceChildren(top,bar,$('h2',S.res.filter(x=>x).length+' / 20 正解'),btn('もう一度',start,'wide primary'));return}
+ const name=shuffle(Object.keys(D))[0],r=shuffle(D[name])[0];
+ const typing=kind=='入力'||(kind=='混合'&&Math.random()<.5);
+ const card=$('div',null,'card'),msg=$('p'),next=btn('次へ',()=>{S.n++;ask()},'wide primary');next.hidden=true;
  let done=false;
- const judge=good=>{if(done)return;done=true;all++;if(good)ok++;msg.textContent=(good?'正解！ ':'不正解。答え：')+(typing?en(r):ja(r))+'　成績 '+ok+'/'+all;next.hidden=false};
- const mode=el('button',typing?'四択に切り替え':'入力に切り替え');mode.onclick=()=>quiz(!typing);
- view.replaceChildren(mode,el('p',name+'の問題'),el('h2',typing?ja(r):en(r)));
+ const judge=good=>{if(done)return;done=true;S.res.push(good);const k=name+r[0];M[k]=good?Math.min((M[k]??0)+1,3):0;try{localStorage.setItem('mastery',JSON.stringify(M))}catch(e){}
+  msg.textContent=good?'正解！':'答え：'+(typing?en(name,r):ja(name,r));bar.children[S.n].style.background=good?'#6cc783':'#d9767d';next.hidden=false;say(en(name,r))};
+ card.append($('small',name),$('h2',typing?ja(name,r):en(name,r)));
  if(typing){
-  const i=el('input'),go=el('button','答える');
-  const norm=s=>s.toLowerCase().replace(/[’']/g,'').replace(/[.,!?]/g,'').replace(/\s+/g,' ').trim();
-  i.placeholder=name=='文法'?'例文を英語で入力':'英語で入力';i.autocapitalize='off';
-  const hint=en(r).split(' ').map(w=>w[0]+'＿'.repeat(Math.max(w.length-1,0))).join(' ');
-  go.onclick=()=>{if(i.value.trim())judge(norm(i.value)==norm(en(r)))};
-  i.onkeydown=e=>{if(e.key=='Enter'&&!e.isComposing)go.onclick()};
-  view.append(el('small','手がかり：'+hint),i,go);
+  const i=$('input'),norm=s=>s.toLowerCase().replace(/[’']/g,'').replace(/[.,!?]/g,'').replace(/\s+/g,' ').trim();
+  const check=()=>{if(i.value.trim())judge(norm(i.value)==norm(en(name,r)))};
+  i.placeholder='英語で入力';i.autocapitalize='off';i.onkeydown=e=>{if(e.key=='Enter'&&!e.isComposing)check()};
+  card.append($('small','手がかり：'+en(name,r).split(' ').map(w=>w[0]+'＿'.repeat(w.length-1)).join(' ')),i,btn('答え合わせ',check,'wide primary'));
  }else{
-  const s=new Set([ja(r)]);while(s.size<4)s.add(ja(pick(D[name])));
-  [...s].sort(()=>Math.random()-.5).forEach(c=>{const b=el('button',c,'choice');b.onclick=()=>judge(c==ja(r));view.append(b)});
- }
- view.append(msg,next)}
-const nav=document.getElementById('nav');
-['単語','文法','言い回し','問題'].forEach(n=>{const b=el('button',n);b.onclick=()=>{[...nav.children].forEach(x=>x.setAttribute('aria-pressed',x==b));n=='問題'?quiz(false):list(n)};nav.append(b)});
-nav.firstChild.click();
+  card.append(spk(en(name,r)));
+  const c=new Set([ja(name,r)]);while(c.size<4)c.add(ja(name,shuffle(D[name])[0]));
+  shuffle([...c]).forEach(x=>card.append(btn(x,()=>judge(x==ja(name,r)),'wide')))}
+ card.append(btn('分からない',()=>judge(false),'wide'),msg,next);
+ view.replaceChildren(top,bar,card)}
+function go(n){[...nav.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent==n));n=='成績'?home():n=='問題'?start():list(n)}
+['単語','文法','言い回し','問題','成績'].forEach(n=>nav.append(btn(n,()=>go(n))));
+go('単語');
 </script>
 </body>
 </html>
