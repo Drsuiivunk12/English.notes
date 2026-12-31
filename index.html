@@ -30,6 +30,9 @@ small{color:var(--sub);display:block}
 .ja{font-size:1.9rem;font-weight:800;line-height:1.4;margin:.6rem 0;color:var(--blue)}
 .sub{color:var(--sub)}
 .spk{display:inline-flex;align-items:center;gap:.3rem;margin:.3rem}
+body{min-height:100vh;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.fix{position:fixed;left:1rem;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));width:auto;max-width:38rem;margin:0 auto;min-height:3.6rem}
+main{padding-bottom:6rem}
 </style>
 </head>
 <body>
@@ -369,7 +372,10 @@ function home(){
  const card=$('div',null,'card'),d=$('div',null,'donut');d.style.background=t?'conic-gradient('+stops+')':'var(--line)';d.append($('span',t));
  card.append($('b','学習の定着度'),d,...['要練習','上達中','得意','習得'].map((l,i)=>{const p=$('div',l+'　'+c[i]),o=$('span',null,'dot');o.style.background=col[i];p.prepend(o);return p}),btn('今すぐ練習する',()=>go('問題'),'wide primary'));
  view.replaceChildren(card)}
+let flip=null;
+document.addEventListener('click',e=>{if(flip&&!e.target.closest('button,input'))flip(e.clientX<innerWidth/2?-1:1)});
 function list(name,mode='カード',i=0){
+ flip=null;
  const a=D[name],top=seg(['カード','一覧'],mode,m=>list(name,m,i));
  const info=r=>name=='単語'?['/'+r[1]+'/',r[2],r[3]]:name=='文法'?[r[1],r[2]]:[r[1]+(r[2]?'（'+r[2]+'）':'')];
  if(mode=='一覧'){
@@ -378,7 +384,8 @@ function list(name,mode='カード',i=0){
   q.oninput=draw;draw();view.replaceChildren(top,q,box);return}
  const r=a[i],card=$('div',null,'card'),back=$('div');back.hidden=true;back.append(...info(r).map(x=>$('p',x,x==ja(name,r)||x.startsWith(ja(name,r)+'（')?'ja':'sub')));
  if(name=='単語')back.append(spk(r[3],'例文'));
- card.append($('h2',r[0]),spk(name=='文法'?r[2]:r[0]),back,btn('意味を見る',e=>{back.hidden=false;e.target.hidden=true},'wide primary'));
+ card.append($('h2',r[0]),spk(name=='文法'?r[2]:r[0]),back,btn('意味を見る',e=>{if(back.hidden){back.hidden=false;e.target.textContent='次へ'}else flip(1)},'wide primary fix'));
+ flip=d=>list(name,mode,(i+d+a.length)%a.length);
  view.replaceChildren(top,$('small',(i+1)+' / '+a.length),card,btn('前へ',()=>list(name,mode,(i+a.length-1)%a.length)),btn('次へ',()=>list(name,mode,(i+1)%a.length)))}
 let kind='混合',S;
 function start(){S={n:0,res:[]};ask()}
@@ -404,7 +411,7 @@ function ask(){
   shuffle([...c]).forEach(x=>card.append(btn(x,()=>judge(x==ja(name,r)),'wide')))}
  card.append(btn('分からない',()=>judge(false),'wide'),msg,next);
  view.replaceChildren(top,bar,card)}
-function go(n){[...nav.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent==n));n=='成績'?home():n=='問題'?start():list(n)}
+function go(n){flip=null;[...nav.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent==n));n=='成績'?home():n=='問題'?start():list(n)}
 ['単語','文法','言い回し','問題','成績'].forEach(n=>nav.append(btn(n,()=>go(n))));
 go('単語');
 </script>
